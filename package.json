@@ -1,6 +1,6 @@
 {
   "name": "issufy",
-  "description": "Fix issues in GitHub repositories using Claude / GitHub in an interactive manner.",
+  "description": "Fix issues in GitHub repositories using Claude Code / Codex / Gemini CLI in an interactive manner.",
   "keywords": [
     "issufy",
     "fix",
@@ -16,9 +16,10 @@
   ],
   "license": "MIT",
   "version": "1.0.0",
+  "type": "module",
   "main": "lib/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "author": "Ionică Bizău <bizauionica@gmail.com> (https://ionicabizau.net)",
   "homepage": "https://github.com/IonicaBizau/issufy#readme",
@@ -44,5 +45,19 @@
   },
   "bugs": {
     "url": "https://github.com/IonicaBizau/issufy/issues"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.8.1",
+    "picocolors": "^1.1.1",
+    "tilda": "^4.4.17"
+  },
+  "bin": {
+    "issufy": "bin/issufy.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "exports": {
+    ".": "./lib/index.js"
   }
 }
